@@ -8,16 +8,36 @@
         Title="TicTacToe" Height="600" Width="800">
     <Canvas>
         <Label Content="Tic-Tac-Toe" Canvas.Left="10" Canvas.Top="10" FontSize="50"/>
-        <Label Content="Name X:" Canvas.Left="300" Canvas.Top="20" FontSize="20"/>
+        <Label Content="Player X:" Canvas.Left="300" Canvas.Top="20" FontSize="20"/>
         <TextBox x:Name ="xName" Canvas.Left="385" Canvas.Top="30" Width="120" Height="20"/>
-        <Label Content="Name O:" Canvas.Left="300" Canvas.Top="50" FontSize="20"/>
+        <Label Content="Player O:" Canvas.Left="300" Canvas.Top="50" FontSize="20"/>
         <TextBox x:Name ="oName" Canvas.Left="385" Canvas.Top="60" Width="120" Height="20"/>
-        <Label Content="1_ Points:" Canvas.Left="500" Canvas.Top="20" FontSize="20" HorizontalContentAlignment="Right" Width="200"/>
-        <Label Content="2_ Points:" Canvas.Left="500" Canvas.Top="50" FontSize="20" HorizontalContentAlignment="Right" Width="200"/>
-        <Label Content="Player Turn:" Canvas.Left="50" Canvas.Top="70" FontSize="20" Width="200"/>
+        <Label x:Name ="xPoints" Content="Points:" Canvas.Left="500" Canvas.Top="20" FontSize="20" HorizontalContentAlignment="Right" Width="200"/>
+        <Label x:Name ="oPoints" Content="Points:" Canvas.Left="500" Canvas.Top="50" FontSize="20" HorizontalContentAlignment="Right" Width="200"/>
+        <Label x:Name ="playerTurn" Content="Player Turn:" Canvas.Left="50" Canvas.Top="70" FontSize="20" Width="200"/>
 
-        <Rectangle Width="120" Height="120" Canvas.Left="60" Canvas.Top="120" Name="Tile1" Stroke="Black" StrokeThickness="3" Fill="White" MouseLeftButtonDown="MyRectangle_MouseLeftButtonDown"/>
-        <Label Content="" Canvas.Left="90" Canvas.Top="110" FontSize="90"/>
+        <Rectangle x:Name="square1" Width="120" Height="120" Canvas.Left="60" Canvas.Top="120" Stroke="Black" StrokeThickness="3" Fill="White" MouseLeftButtonDown="Rectangle_MouseLeftButtonDown"/>
+        <Label x:Name="text1" Content="" Canvas.Left="90" Canvas.Top="110" FontSize="90"/>
+        <Rectangle x:Name="square2" Width="120" Height="120" Canvas.Left="200" Canvas.Top="120" Stroke="Black" StrokeThickness="3" Fill="White" MouseLeftButtonDown="Rectangle_MouseLeftButtonDown"/>
+        <Label x:Name="text2" Content="" Canvas.Left="230" Canvas.Top="110" FontSize="90"/>
+        <Rectangle x:Name="square3" Width="120" Height="120" Canvas.Left="340" Canvas.Top="120" Stroke="Black" StrokeThickness="3" Fill="White" MouseLeftButtonDown="Rectangle_MouseLeftButtonDown"/>
+        <Label x:Name="text3" Content="" Canvas.Left="370" Canvas.Top="110" FontSize="90"/>
+        <Rectangle x:Name="square4" Width="120" Height="120" Canvas.Left="60" Canvas.Top="260" Stroke="Black" StrokeThickness="3" Fill="White" MouseLeftButtonDown="Rectangle_MouseLeftButtonDown"/>
+        <Label x:Name="text4" Content="" Canvas.Left="90" Canvas.Top="250" FontSize="90"/>
+        <Rectangle x:Name="square5" Width="120" Height="120" Canvas.Left="200" Canvas.Top="260" Stroke="Black" StrokeThickness="3" Fill="White" MouseLeftButtonDown="Rectangle_MouseLeftButtonDown"/>
+        <Label x:Name="text5" Content="" Canvas.Left="230" Canvas.Top="250" FontSize="90"/>
+        <Rectangle x:Name="square6" Width="120" Height="120" Canvas.Left="340" Canvas.Top="260" Stroke="Black" StrokeThickness="3" Fill="White" MouseLeftButtonDown="Rectangle_MouseLeftButtonDown"/>
+        <Label x:Name="text6" Content="" Canvas.Left="370" Canvas.Top="250" FontSize="90"/>
+        <Rectangle Name="square7" Width="120" Height="120" Canvas.Left="60" Canvas.Top="400" Stroke="Black" StrokeThickness="3" Fill="White" MouseLeftButtonDown="Rectangle_MouseLeftButtonDown"/>
+        <Label x:Name="text7" Content="" Canvas.Left="90" Canvas.Top="390" FontSize="90"/>
+        <Rectangle x:Name="square8" Width="120" Height="120" Canvas.Left="200" Canvas.Top="400" Stroke="Black" StrokeThickness="3" Fill="White" MouseLeftButtonDown="Rectangle_MouseLeftButtonDown"/>
+        <Label x:Name="text8" Content="" Canvas.Left="230" Canvas.Top="390" FontSize="90"/>
+        <Rectangle x:Name="square9" Width="120" Height="120" Canvas.Left="340" Canvas.Top="400" Stroke="Black" StrokeThickness="3" Fill="White" MouseLeftButtonDown="Rectangle_MouseLeftButtonDown"/>
+        <Label x:Name="text9" Content="" Canvas.Left="370" Canvas.Top="390" FontSize="90"/>
+
+        <Button Content="_Reset" Width="200" Height="120" Canvas.Left="550" Canvas.Top="120" FontSize="40" Click="Reset" ToolTip="Click to reset application"/>
+        <Button Content="_Exit" Width="200" Height="120" Canvas.Left="550" Canvas.Top="260" FontSize="40" Click="Exit" ToolTip="Click to reset application"/>
+
 
     </Canvas>
 </Window>

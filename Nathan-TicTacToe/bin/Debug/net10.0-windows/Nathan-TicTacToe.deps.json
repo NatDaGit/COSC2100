@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Nathan-TicTacToe/1.0.0": {
+        "runtime": {
+          "Nathan-TicTacToe.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Nathan-TicTacToe/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
