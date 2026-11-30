@@ -6,14 +6,16 @@
         xmlns:local="clr-namespace:Nathan_TicTacToe"
         mc:Ignorable="d"
         Title="TicTacToe" Height="600" Width="800">
-    <Canvas>
+    <Canvas x:Name="board">
         <Label Content="Tic-Tac-Toe" Canvas.Left="10" Canvas.Top="10" FontSize="50"/>
-        <Label Content="Player X:" Canvas.Left="300" Canvas.Top="20" FontSize="20"/>
-        <TextBox x:Name ="xName" Canvas.Left="385" Canvas.Top="30" Width="120" Height="20"/>
+        <Label Content="Player X:" Canvas.Left="300" Canvas.Top="10" FontSize="20"/>
+        <Label x:Name ="xName" Canvas.Left="385" Canvas.Top="10" Width="120" Height="40" FontSize="20"/>
         <Label Content="Player O:" Canvas.Left="300" Canvas.Top="50" FontSize="20"/>
-        <TextBox x:Name ="oName" Canvas.Left="385" Canvas.Top="60" Width="120" Height="20"/>
-        <Label x:Name ="xPoints" Content="Points:" Canvas.Left="500" Canvas.Top="20" FontSize="20" HorizontalContentAlignment="Right" Width="200"/>
+        <Label x:Name ="oName" Canvas.Left="385" Canvas.Top="50" Width="120" Height="40" FontSize="20"/>
+        <Label x:Name ="xPoints" Content="Points:" Canvas.Left="500" Canvas.Top="10" FontSize="20" HorizontalContentAlignment="Right" Width="200"/>
+        <Label x:Name ="xPointsNumber" Content="0" Canvas.Left="550" Canvas.Top="10" FontSize="20" HorizontalContentAlignment="Right" Width="200"/>
         <Label x:Name ="oPoints" Content="Points:" Canvas.Left="500" Canvas.Top="50" FontSize="20" HorizontalContentAlignment="Right" Width="200"/>
+        <Label x:Name ="oPointsNumber" Content="0" Canvas.Left="550" Canvas.Top="50" FontSize="20" HorizontalContentAlignment="Right" Width="200"/>
         <Label x:Name ="playerTurn" Content="Player Turn:" Canvas.Left="50" Canvas.Top="70" FontSize="20" Width="200"/>
 
         <Rectangle x:Name="square1" Width="120" Height="120" Canvas.Left="60" Canvas.Top="120" Stroke="Black" StrokeThickness="3" Fill="White" MouseLeftButtonDown="Rectangle_MouseLeftButtonDown"/>

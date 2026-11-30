@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Nathan-TicTacToe")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b8d517029e509972d8a8706d594653cfb9a10ba1")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+42f607bab57b1a235a24873ada41cf283eb06cef")]
 [assembly: System.Reflection.AssemblyProductAttribute("Nathan-TicTacToe")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Nathan-TicTacToe")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
