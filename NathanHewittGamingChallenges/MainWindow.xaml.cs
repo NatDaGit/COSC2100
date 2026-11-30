@@ -3,9 +3,12 @@ using System.Windows.Controls;
 
 namespace NathanHewittGamingChallenges
 {
-    /// <summary>
-    /// Interaction logic for MainWindow.xaml
-    /// </summary>
+    /*
+    Nathan Hewitt
+    Assignment 2: gaming challenges
+    2026.11.29
+    COSC2100
+    */
 
     public partial class MainWindow : Window
     {
