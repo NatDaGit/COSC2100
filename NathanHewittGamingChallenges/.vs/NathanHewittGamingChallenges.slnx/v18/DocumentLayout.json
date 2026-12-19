@@ -7,12 +7,28 @@
       "RelativeMoniker": "D:0:0:{906EFE57-8971-B107-A91E-71F74B5C38CE}|NathanHewittGamingChallenges.csproj|solutionrelative:mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{906EFE57-8971-B107-A91E-71F74B5C38CE}|NathanHewittGamingChallenges.csproj|c:\\users\\agent\\documents\\github\\cosc2100\\nathanhewittgamingchallenges\\severityrule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{906EFE57-8971-B107-A91E-71F74B5C38CE}|NathanHewittGamingChallenges.csproj|solutionrelative:severityrule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{906EFE57-8971-B107-A91E-71F74B5C38CE}|NathanHewittGamingChallenges.csproj|c:\\users\\agent\\documents\\github\\cosc2100\\nathanhewittgamingchallenges\\secondwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{906EFE57-8971-B107-A91E-71F74B5C38CE}|NathanHewittGamingChallenges.csproj|solutionrelative:secondwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{906EFE57-8971-B107-A91E-71F74B5C38CE}|NathanHewittGamingChallenges.csproj|c:\\users\\agent\\documents\\github\\cosc2100\\nathanhewittgamingchallenges\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{906EFE57-8971-B107-A91E-71F74B5C38CE}|NathanHewittGamingChallenges.csproj|solutionrelative:mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{906EFE57-8971-B107-A91E-71F74B5C38CE}|NathanHewittGamingChallenges.csproj|c:\\users\\agent\\documents\\github\\cosc2100\\nathanhewittgamingchallenges\\secondwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{906EFE57-8971-B107-A91E-71F74B5C38CE}|NathanHewittGamingChallenges.csproj|solutionrelative:secondwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{906EFE57-8971-B107-A91E-71F74B5C38CE}|NathanHewittGamingChallenges.csproj|c:\\users\\agent\\documents\\github\\cosc2100\\nathanhewittgamingchallenges\\rule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{906EFE57-8971-B107-A91E-71F74B5C38CE}|NathanHewittGamingChallenges.csproj|solutionrelative:rule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{906EFE57-8971-B107-A91E-71F74B5C38CE}|NathanHewittGamingChallenges.csproj|c:\\users\\agent\\documents\\github\\cosc2100\\nathanhewittgamingchallenges\\standardrule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{906EFE57-8971-B107-A91E-71F74B5C38CE}|NathanHewittGamingChallenges.csproj|solutionrelative:standardrule.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -22,11 +38,36 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 3,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
+              "Title": "SecondWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\agent\\Documents\\GitHub\\COSC2100\\NathanHewittGamingChallenges\\SecondWindow.xaml.cs",
+              "RelativeDocumentMoniker": "SecondWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\agent\\Documents\\GitHub\\COSC2100\\NathanHewittGamingChallenges\\SecondWindow.xaml.cs",
+              "RelativeToolTip": "SecondWindow.xaml.cs",
+              "ViewState": "AgIAAFAAAAAAAAAAAAAuwGsAAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-18T14:29:50.17Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SecondWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\agent\\Documents\\GitHub\\COSC2100\\NathanHewittGamingChallenges\\SecondWindow.xaml",
+              "RelativeDocumentMoniker": "SecondWindow.xaml",
+              "ToolTip": "C:\\Users\\agent\\Documents\\GitHub\\COSC2100\\NathanHewittGamingChallenges\\SecondWindow.xaml",
+              "RelativeToolTip": "SecondWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-17T18:06:08.956Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
               "Title": "MainWindow.xaml",
               "DocumentMoniker": "C:\\Users\\agent\\Documents\\GitHub\\COSC2100\\NathanHewittGamingChallenges\\MainWindow.xaml",
               "RelativeDocumentMoniker": "MainWindow.xaml",
@@ -44,22 +85,47 @@
               "RelativeDocumentMoniker": "MainWindow.xaml.cs",
               "ToolTip": "C:\\Users\\agent\\Documents\\GitHub\\COSC2100\\NathanHewittGamingChallenges\\MainWindow.xaml.cs",
               "RelativeToolTip": "MainWindow.xaml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAMAAAAAAAAAA==",
+              "ViewState": "AgIAAOoAAAAAAAAAAAAAACEBAABpAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-27T19:27:12.2Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 5,
               "Title": "Rule.cs",
               "DocumentMoniker": "C:\\Users\\agent\\Documents\\GitHub\\COSC2100\\NathanHewittGamingChallenges\\Rule.cs",
               "RelativeDocumentMoniker": "Rule.cs",
               "ToolTip": "C:\\Users\\agent\\Documents\\GitHub\\COSC2100\\NathanHewittGamingChallenges\\Rule.cs",
               "RelativeToolTip": "Rule.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAACMAAAAgAAAAAAAAAA==",
+              "ViewState": "AgIAABsAAAAAAAAAAAAmwCcAAAAQAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-29T06:17:42.176Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "StandardRule.cs",
+              "DocumentMoniker": "C:\\Users\\agent\\Documents\\GitHub\\COSC2100\\NathanHewittGamingChallenges\\StandardRule.cs",
+              "RelativeDocumentMoniker": "StandardRule.cs",
+              "ToolTip": "C:\\Users\\agent\\Documents\\GitHub\\COSC2100\\NathanHewittGamingChallenges\\StandardRule.cs",
+              "RelativeToolTip": "StandardRule.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T01:45:10.737Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SeverityRule.cs",
+              "DocumentMoniker": "C:\\Users\\agent\\Documents\\GitHub\\COSC2100\\NathanHewittGamingChallenges\\SeverityRule.cs",
+              "RelativeDocumentMoniker": "SeverityRule.cs",
+              "ToolTip": "C:\\Users\\agent\\Documents\\GitHub\\COSC2100\\NathanHewittGamingChallenges\\SeverityRule.cs",
+              "RelativeToolTip": "SeverityRule.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-06T01:48:57.005Z",
+              "EditorCaption": ""
             }
           ]
         }

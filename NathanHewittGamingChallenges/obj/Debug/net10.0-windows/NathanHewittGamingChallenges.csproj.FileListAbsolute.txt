@@ -19,3 +19,6 @@ C:\Users\agent\Documents\GitHub\COSC2100\NathanHewittGamingChallenges\obj\Debug\
 C:\Users\agent\Documents\GitHub\COSC2100\NathanHewittGamingChallenges\obj\Debug\net10.0-windows\NathanHewittGamingChallenges.genruntimeconfig.cache
 C:\Users\agent\Documents\GitHub\COSC2100\NathanHewittGamingChallenges\obj\Debug\net10.0-windows\ref\NathanHewittGamingChallenges.dll
 C:\Users\agent\Documents\GitHub\COSC2100\NathanHewittGamingChallenges\obj\Debug\net10.0-windows\NathanHe.78B73FEE.Up2Date
+C:\Users\agent\Documents\GitHub\COSC2100\NathanHewittGamingChallenges\obj\Debug\net10.0-windows\NathanHewittGamingChallenges.sourcelink.json
+C:\Users\agent\Documents\GitHub\COSC2100\NathanHewittGamingChallenges\obj\Debug\net10.0-windows\SecondWindow.g.cs
+C:\Users\agent\Documents\GitHub\COSC2100\NathanHewittGamingChallenges\obj\Debug\net10.0-windows\SecondWindow.baml

@@ -7,13 +7,14 @@ using System.Xml.Linq;
 namespace NathanHewittGamingChallenges
 {
     // The rule class, used to store each of the 3 rules.
-    internal class Rule
+    internal abstract class Rule
     {
         // The three components of a rule; the action, the consequence, and the time (in seconds).
-        private string action;
-        private string consequence;
-        private double time;
-
+        protected string action;
+        protected string consequence;
+        protected double time;
+        protected bool IsDisabled = false;
+        
         // get/set methods for each of these values.
         public string Action 
         {
@@ -33,13 +34,21 @@ namespace NathanHewittGamingChallenges
             set { time = value; }
         }
 
-        // The rule constructor.
-        public Rule(string action, string consequence, double time)
+        public class InvalidRuleException : Exception
         {
-            Action = action;
-            Consequence = consequence;
-            Time = time;
-        }
+            public InvalidRuleException() {
+                
+            }
 
+            public InvalidRuleException(string message) : base(message)
+            {
+
+            }
+
+            public InvalidRuleException(string message, Exception innerException) : base(message, innerException)
+            {
+
+            }
+        }
     }
 }

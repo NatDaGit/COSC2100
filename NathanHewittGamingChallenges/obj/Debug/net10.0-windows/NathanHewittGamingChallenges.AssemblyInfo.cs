@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("NathanHewittGamingChallenges")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+42f607bab57b1a235a24873ada41cf283eb06cef")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d04a60026362ed79eafaee7f23245bbd26adf5f7")]
 [assembly: System.Reflection.AssemblyProductAttribute("NathanHewittGamingChallenges")]
 [assembly: System.Reflection.AssemblyTitleAttribute("NathanHewittGamingChallenges")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
